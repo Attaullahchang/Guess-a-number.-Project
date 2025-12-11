@@ -1,0 +1,1 @@
+"I have developed a fully functional Number Guessing Game using JavaScript, showcasing my ability to build interactive and user-focused features. As a Senior Software Engineer with strong full-stack development skills, I am now seeking new and challenging remote job opportunities where I can contribute to high-quality, scalable applications."
